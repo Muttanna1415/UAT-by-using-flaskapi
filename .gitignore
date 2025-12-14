@@ -1,0 +1,31 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configs
+.vscode/
+.idea/
+
+# Temporary / cache data
+*.log
+*.tmp
+.cache/
+__pypackages__/
+
+# Uploads and generated DBs
+uat_uploads/
+chroma_db/
+uploads/
+
+# Python test artifacts
+coverage/
+.pytest_cache/
